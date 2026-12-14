@@ -2,13 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:89B4FA,100:CBA6F7&height=84&section=header)
 
-
-<p align="center">
-  <strong>Hi, I'm Tran Le Quoc Anh</strong> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="Waving hand"><br>
-  <em>Small steps every day.</em> 💪
-</p>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&pause=1000&color=CBA6F7&center=true&width=650&lines=Information+Technology+Student;VKU+University;Build.+Learn.+Improve.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Tran+Le+Quoc+Anh;Information+Technology+Student;VKU+University;Small+steps+every+day+%F0%9F%92%AA)](https://git.io/typing-svg)
 </div>
 
 ### 🧠 Tech Stack
